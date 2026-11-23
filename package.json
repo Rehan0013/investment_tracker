@@ -9,6 +9,9 @@
     "lint": "eslint",
     "seed": "tsx scripts/seed.ts"
   },
+  "browserslist": [
+    "defaults"
+  ],
   "dependencies": {
     "@base-ui/react": "^1.4.1",
     "@hookform/resolvers": "^5.2.2",

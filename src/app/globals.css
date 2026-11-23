@@ -172,19 +172,93 @@ html.dark body {
   background-attachment: fixed;
 }
 
-/* Card & Surface Tokens */
-.luxury-card, .richpath-card {
-  background: #ffffff;
+/* Card & Surface Tokens - Luxury Micro-Textured Finish */
+.luxury-card,
+.richpath-card,
+.card-textured,
+.investment-card,
+[data-slot="card"] {
+  background-color: var(--card);
+  background-image: 
+    radial-gradient(rgba(100, 116, 139, 0.075) 1px, transparent 1px),
+    radial-gradient(ellipse 70% 40% at 20% 0%, rgba(139, 92, 246, 0.05), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.92) 100%);
+  background-size: 18px 18px, 100% 100%, 100% 100%;
   border: 1px solid var(--border);
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-radius: 1.25rem;
+  position: relative;
 }
 
-.dark .luxury-card, .dark .richpath-card {
-  background: linear-gradient(180deg, rgba(20, 21, 28, 0.85) 0%, rgba(13, 14, 19, 0.95) 100%);
+.dark .luxury-card,
+.dark .richpath-card,
+.dark .card-textured,
+.dark .investment-card,
+.dark [data-slot="card"] {
+  background-color: #101116;
+  background-image: 
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    radial-gradient(ellipse 75% 45% at 20% 0%, rgba(139, 92, 246, 0.12), transparent 70%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, transparent 40%, rgba(0, 0, 0, 0.2) 100%),
+    linear-gradient(180deg, rgba(20, 21, 28, 0.88) 0%, rgba(12, 13, 18, 0.96) 100%);
+  background-size: 20px 20px, 100% 100%, 100% 100%, 100% 100%;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.09), inset 0 0 20px -6px rgba(139, 92, 246, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-radius: 1.25rem;
+  position: relative;
+}
+
+/* Interactive Touch & Hover Spotlight for Cards */
+.card-textured::before,
+.investment-card::before,
+[data-slot="card"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    circle 260px at var(--mouse-x, -500px) var(--mouse-y, -500px),
+    rgba(139, 92, 246, 0.16) 0%,
+    rgba(139, 92, 246, 0.05) 50%,
+    transparent 80%
+  );
+  opacity: var(--card-active, 0);
+  transition: opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 0;
+}
+
+/* Texture illumination under touch / cursor */
+.dark .card-textured::after,
+.dark .investment-card::after,
+.dark [data-slot="card"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle 220px at var(--mouse-x, -500px) var(--mouse-y, -500px),
+    rgba(255, 255, 255, 0.11) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  opacity: var(--card-active, 0);
+  transition: opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 0;
+}
+
+/* Investment Cards Micro-Grid Specular Overhaul */
+.investment-card {
+  position: relative;
+}
+
+.dark .investment-card {
+  box-shadow: 0 14px 34px -10px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 0 20px -4px rgba(139, 92, 246, 0.08);
 }
 
 /* Signature Radiant Lavender / Violet Card */

@@ -171,7 +171,7 @@ export default async function DashboardPage() {
 
       {/* Bonus Distribution Bar */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-        <div className="p-4 rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] flex items-center justify-between shadow-sm hover:border-purple-500/30 transition-all">
+        <div className="card-textured p-4 rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] flex items-center justify-between shadow-sm hover:border-purple-500/30 transition-all">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20 flex items-center justify-center shrink-0">
               <Gift className="w-4 h-4 stroke-[2]" />
@@ -192,7 +192,7 @@ export default async function DashboardPage() {
           </div>
         </div>
 
-        <div className="p-4 rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] flex items-center justify-between shadow-sm hover:border-violet-500/30 transition-all">
+        <div className="card-textured p-4 rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] flex items-center justify-between shadow-sm hover:border-violet-500/30 transition-all">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20 flex items-center justify-center shrink-0">
               <Sparkles className="w-4 h-4 stroke-[2]" />

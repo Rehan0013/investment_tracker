@@ -112,7 +112,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
   return (
     <div className="space-y-6">
       {/* Top Dossier Header Card */}
-      <Card className="p-4 sm:p-6 border-border shadow-sm bg-card text-card-foreground">
+      <Card className="card-textured p-4 sm:p-6 border-border shadow-sm bg-card text-card-foreground">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-border/70">
           <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
             <div className="h-10 w-10 sm:h-12 sm:w-12 rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20 flex items-center justify-center font-bold text-base sm:text-lg shrink-0 shadow-xs">
@@ -278,7 +278,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3.5 text-xs font-mono">
-            <div className="p-3 rounded-xl bg-card border border-border/80 space-y-1">
+            <div className="card-textured p-3 rounded-xl bg-card border border-border/80 space-y-1">
               <span className="text-[10px] uppercase font-sans tracking-wider text-muted-foreground font-semibold flex items-center gap-1.5">
                 <User className="w-3.5 h-3.5 text-muted-foreground" /> Account Holder
               </span>
@@ -287,7 +287,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
               </p>
             </div>
 
-            <div className="p-3 rounded-xl bg-card border border-border/80 space-y-1">
+            <div className="card-textured p-3 rounded-xl bg-card border border-border/80 space-y-1">
               <span className="text-[10px] uppercase font-sans tracking-wider text-muted-foreground font-semibold flex items-center gap-1.5">
                 <Building2 className="w-3.5 h-3.5 text-muted-foreground" /> Bank Name
               </span>
@@ -296,7 +296,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
               </p>
             </div>
 
-            <div className="p-3 rounded-xl bg-card border border-border/80 space-y-1">
+            <div className="card-textured p-3 rounded-xl bg-card border border-border/80 space-y-1">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] uppercase font-sans tracking-wider text-muted-foreground font-semibold flex items-center gap-1.5">
                   <Hash className="w-3.5 h-3.5 text-muted-foreground" /> Account Number
@@ -316,7 +316,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
               </p>
             </div>
 
-            <div className="p-3 rounded-xl bg-card border border-border/80 space-y-1">
+            <div className="card-textured p-3 rounded-xl bg-card border border-border/80 space-y-1">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] uppercase font-sans tracking-wider text-muted-foreground font-semibold flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> IFSC Code
@@ -351,7 +351,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
 
       {/* Contract Verification & Schedule Details */}
       <div className="grid gap-4 sm:grid-cols-3">
-        <Card className="p-4 border-border bg-card text-card-foreground shadow-xs">
+        <Card className="card-textured p-4 border-border bg-card text-card-foreground shadow-xs">
           <div className="flex items-center gap-2 text-muted-foreground mb-1.5">
             <Phone className="h-3.5 w-3.5 text-violet-500" />
             <span className="text-xs font-semibold uppercase tracking-wider">Contact Number</span>
@@ -361,7 +361,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
           </p>
         </Card>
 
-        <Card className="p-4 border-border bg-card text-card-foreground shadow-xs">
+        <Card className="card-textured p-4 border-border bg-card text-card-foreground shadow-xs">
           <div className="flex items-center gap-2 text-muted-foreground mb-1.5">
             <ShieldCheck className="h-3.5 w-3.5 text-emerald-500" />
             <span className="text-xs font-semibold uppercase tracking-wider">Aadhaar Verification</span>
@@ -371,7 +371,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
           </p>
         </Card>
 
-        <Card className="p-4 border-border bg-card text-card-foreground shadow-xs">
+        <Card className="card-textured p-4 border-border bg-card text-card-foreground shadow-xs">
           <div className="flex items-center gap-2 text-muted-foreground mb-1.5">
             <Calendar className="h-3.5 w-3.5 text-amber-500" />
             <span className="text-xs font-semibold uppercase tracking-wider">Maturity Date</span>
@@ -386,7 +386,7 @@ export function InvestmentDetail({ investment }: { investment: any }) {
       </div>
 
       {/* Lifecycle Progress Bar */}
-      <Card className="p-5 border-border bg-card text-card-foreground space-y-3 shadow-xs">
+      <Card className="card-textured p-5 border-border bg-card text-card-foreground space-y-3 shadow-xs">
         <div className="flex justify-between items-center text-xs">
           <div className="flex items-center gap-2">
             <Sparkles className="h-3.5 w-3.5 text-violet-500" />

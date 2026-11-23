@@ -197,7 +197,7 @@ export function InvestmentsClient({ initialInvestments }: { initialInvestments: 
           ))}
         </div>
       ) : (
-        <div className="border border-border rounded-2xl bg-card overflow-hidden shadow-sm">
+        <div className="card-textured border border-border rounded-2xl bg-card overflow-hidden shadow-sm">
           <div className="overflow-x-auto">
             <Table>
               <TableHeader>

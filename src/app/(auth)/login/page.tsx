@@ -37,7 +37,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 bg-background text-foreground selection:bg-[#8b5cf6] selection:text-white relative overflow-hidden">
+    <div className="min-h-screen flex items-center justify-center p-4 bg-transparent text-foreground selection:bg-[#8b5cf6] selection:text-white relative overflow-hidden">
       {/* Top right theme toggle */}
       <div className="absolute top-4 right-4 z-20">
         <ThemeToggle />
@@ -64,7 +64,7 @@ export default function LoginPage() {
         </div>
 
         {/* Login Card */}
-        <div className="rounded-2xl border border-border dark:border-white/[0.1] bg-card dark:bg-[#101116] p-7 shadow-xl space-y-6 transition-colors">
+        <div className="card-textured rounded-2xl border border-border dark:border-white/[0.1] bg-card dark:bg-[#101116] p-7 shadow-xl space-y-6 transition-colors">
           <div className="space-y-1.5 text-left border-b border-border/80 dark:border-white/[0.06] pb-4">
             <h2 className="text-base font-bold text-foreground flex items-center justify-between">
               <span>Sign In to Syndicate Desk</span>

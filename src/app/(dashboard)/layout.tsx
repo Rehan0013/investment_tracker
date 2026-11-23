@@ -13,7 +13,7 @@ export default async function DashboardLayout({
   const userEmail = session?.user?.email || "adnan@investment.com";
 
   return (
-    <div className="min-h-screen bg-background text-foreground flex antialiased">
+    <div className="min-h-screen bg-transparent text-foreground flex antialiased">
       {/* Left Vertical Icon Rail (Desktop) */}
       <SidebarRail />
 

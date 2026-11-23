@@ -165,7 +165,7 @@ export function TotalBalanceCard({
   };
 
   return (
-    <div className="bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] rounded-3xl p-4 sm:p-6 shadow-sm relative overflow-hidden flex flex-col justify-between transition-colors">
+    <div className="card-textured bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] rounded-3xl p-4 sm:p-6 shadow-sm relative overflow-hidden flex flex-col justify-between transition-colors">
       {/* Top ambient warm glow */}
       <div className="absolute top-0 left-1/4 right-1/4 h-[1px] bg-gradient-to-r from-transparent via-[#8b5cf6]/30 dark:via-[#8b5cf6]/60 to-transparent pointer-events-none" />
 

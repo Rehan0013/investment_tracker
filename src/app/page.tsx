@@ -101,7 +101,7 @@ export default function Home() {
   const monthlyAccrual = totalInvestorProfit / 12;
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground antialiased selection:bg-[#8b5cf6] selection:text-white overflow-x-hidden transition-colors">
+    <div className="min-h-screen flex flex-col bg-transparent text-foreground antialiased selection:bg-[#8b5cf6] selection:text-white overflow-x-hidden transition-colors">
       <HomeBootupWrapper />
       <div id="landing-main-content" className="flex-1 flex flex-col">
         {/* Top Navigation Bar */}
@@ -248,7 +248,7 @@ export default function Home() {
             <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-[70%] h-px bg-gradient-to-r from-transparent via-[#8b5cf6] to-transparent shadow-[0_0_20px_#8b5cf6]" />
 
             {/* EMBEDDED DASHBOARD SHOWCASE CARD */}
-            <div className="relative rounded-2xl border border-border dark:border-white/[0.12] bg-card dark:bg-[#101116] p-4 sm:p-7 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9)] overflow-hidden transition-colors">
+            <div className="card-textured relative rounded-2xl border border-border dark:border-white/[0.12] bg-card dark:bg-[#101116] p-4 sm:p-7 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] dark:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9)] overflow-hidden transition-colors">
               {/* Inner ambient glow */}
               <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#8b5cf6]/5 rounded-full blur-3xl pointer-events-none" />
 
@@ -455,7 +455,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Card 1: Supports Any Payment Gateway */}
-            <div className="rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
+            <div className="card-textured rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
               <div className="space-y-2">
                 <h3 className="text-lg font-bold text-foreground dark:text-white">Supports Any Payment Gateway</h3>
                 <p className="text-xs text-muted-foreground dark:text-zinc-400 leading-relaxed">
@@ -485,7 +485,7 @@ export default function Home() {
             </div>
 
             {/* Card 2: Automated Payment Scheduling with Concentric Orbital Rings */}
-            <div className="rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
+            <div className="card-textured rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
               <div className="space-y-2">
                 <h3 className="text-lg font-bold text-foreground dark:text-white">Automated Maturity Scheduling</h3>
                 <p className="text-xs text-muted-foreground dark:text-zinc-400 leading-relaxed">
@@ -591,7 +591,7 @@ export default function Home() {
             </div>
 
             {/* Card 3: Payments Without Limits / Investor Settlement Ledger */}
-            <div className="rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
+            <div className="card-textured rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
               <div className="space-y-2">
                 <h3 className="text-lg font-bold text-foreground dark:text-white">Payments Without Limits</h3>
                 <p className="text-xs text-muted-foreground dark:text-zinc-400 leading-relaxed">
@@ -632,7 +632,7 @@ export default function Home() {
             </div>
 
             {/* Card 4: Real-Time Return & Expense Tracking */}
-            <div className="rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
+            <div className="card-textured rounded-2xl bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between hover:border-primary/40 dark:hover:border-white/[0.14] transition-all shadow-sm">
               <div className="space-y-2">
                 <h3 className="text-lg font-bold text-foreground dark:text-white">Real-Time Accrual Tracking</h3>
                 <p className="text-xs text-muted-foreground dark:text-zinc-400 leading-relaxed">
@@ -677,7 +677,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-border dark:border-white/[0.08] bg-card dark:bg-[#101116] p-6 sm:p-8 space-y-6 shadow-xl">
+            <div className="card-textured rounded-2xl border border-border dark:border-white/[0.08] bg-card dark:bg-[#101116] p-6 sm:p-8 space-y-6 shadow-xl">
               {/* Presets Chips */}
               <div className="space-y-2">
                 <span className="text-xs font-medium text-foreground">Quick Allocation Presets:</span>

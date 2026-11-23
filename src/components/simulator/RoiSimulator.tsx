@@ -28,7 +28,7 @@ export function RoiSimulator() {
   return (
     <div className="space-y-6">
       {/* Simulator Control Card */}
-      <div className="rounded-3xl border border-border bg-card p-4 sm:p-8 space-y-6 shadow-sm relative overflow-hidden transition-colors">
+      <div className="card-textured rounded-3xl border border-border bg-card p-4 sm:p-8 space-y-6 shadow-sm relative overflow-hidden transition-colors">
         {/* Ambient warm top glow in dark mode */}
         <div className="absolute top-0 left-1/4 right-1/4 h-[1px] bg-gradient-to-r from-transparent via-violet-500/30 to-transparent pointer-events-none" />
 

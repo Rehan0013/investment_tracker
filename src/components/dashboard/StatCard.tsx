@@ -94,7 +94,7 @@ export function StatCard({
   return (
     <div
       className={cn(
-        "p-3.5 sm:p-5 rounded-2xl bg-card border border-border shadow-sm flex flex-col justify-between transition-all duration-200 group/stat hover:border-primary/40 dark:hover:border-white/20 hover:shadow-md",
+        "card-textured p-3.5 sm:p-5 rounded-2xl bg-card border border-border shadow-sm flex flex-col justify-between transition-all duration-200 group/stat hover:border-primary/40 dark:hover:border-white/20 hover:shadow-md",
         accentStyles[accent],
         className
       )}

@@ -53,7 +53,7 @@ export function RecentTransactionsCard({ investments }: RecentTransactionsCardPr
   ];
 
   return (
-    <div className="bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] rounded-3xl p-4 sm:p-6 shadow-sm relative overflow-hidden flex flex-col justify-between transition-colors">
+    <div className="card-textured bg-card dark:bg-[#101116] border border-border dark:border-white/[0.08] rounded-3xl p-4 sm:p-6 shadow-sm relative overflow-hidden flex flex-col justify-between transition-colors">
       {/* Header */}
       <div className="flex items-center justify-between mb-4">
         <div>

@@ -3,6 +3,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SessionProvider } from "@/components/session-provider";
+import { ConstellationBackground } from "@/components/shared/ConstellationBackground";
 
 export const metadata: Metadata = {
   title: "Eye-Vision — Private Investment & Return Ledger",
@@ -65,7 +66,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col font-sans bg-background text-foreground antialiased selection:bg-neutral-900 selection:text-white dark:selection:bg-neutral-100 dark:selection:text-black">
+      <body className="min-h-full flex flex-col font-sans bg-background text-foreground antialiased selection:bg-neutral-900 selection:text-white dark:selection:bg-neutral-100 dark:selection:text-black relative">
         <SessionProvider>
           <ThemeProvider
             attribute="class"
@@ -73,7 +74,10 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-            {children}
+            <ConstellationBackground />
+            <div className="relative z-[1] flex-1 flex flex-col min-w-0">
+              {children}
+            </div>
             <Toaster position="top-right" richColors />
           </ThemeProvider>
         </SessionProvider>
